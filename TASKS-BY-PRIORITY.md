@@ -13,4 +13,4 @@
 
 * make able to screen phone to computer / find out how 
 
-* 
+* prepare for the pitch.
