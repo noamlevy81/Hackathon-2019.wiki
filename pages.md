@@ -30,3 +30,5 @@
 
 * category, name, admin, distance.
 
+* clicking to go to event form.
+
