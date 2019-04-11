@@ -25,6 +25,6 @@
 
 * Login with facebook
 
-
-
+--------SEARCH RESULTS-------
+* A list of event names sorted by distance.
 
