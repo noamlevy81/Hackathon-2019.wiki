@@ -5,6 +5,8 @@
 
 --OTHER--
 
+* check market size.
+
 * make a logo
 
 * prepare a presentation
