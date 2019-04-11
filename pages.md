@@ -17,7 +17,7 @@
 
 * Events I attend 
 
-* Pending events
+* Pending invitations 
 
 * ?maybe settings?
 
