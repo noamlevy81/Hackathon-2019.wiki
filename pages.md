@@ -17,6 +17,8 @@
 
 * Events I attend 
 
+* Pending events
+
 * ?maybe settings?
 
 --------LOGIN-------
