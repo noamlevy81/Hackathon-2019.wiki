@@ -5,11 +5,13 @@
 
 --OTHER--
 
-* check market size.
+* check market size.  V
 
-* make a logo
+* make a logo V
 
-* prepare a presentation
+* make buttons V
+
+* prepare a presentation V
 
 * make able to screen phone to computer / find out how 
 
