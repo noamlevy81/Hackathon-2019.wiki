@@ -28,3 +28,5 @@
 --------SEARCH RESULTS-------
 * A list of event names sorted by distance.
 
+* category, name, admin, distance.
+
